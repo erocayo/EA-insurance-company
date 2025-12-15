@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>InsuranceCo | Home</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        .hero {
+            background: linear-gradient(135deg, #0d6efd, #084298);
+            color: white;
+            padding: 150px 0 120px 0;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 700;
+        }
+        .hero p {
+            font-size: 1.3rem;
+        }
+        .section-padding {
+            padding: 70px 0;
+        }
+        .card {
+            border-radius: 12px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="/index.html">InsuranceCo</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="nav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link active" href="/index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="/about.html">About</a></li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle " href="/systems.html" role="button" data-bs-toggle="dropdown">
+                        Systems
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="/systems.html">Overview</a></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item" href="/systems.html#onboarding">Client Onboarding</a></li>
+                        <li><a class="dropdown-item" href="/systems.html#claims">Claims Processing</a></li>
+                        <li><a class="dropdown-item" href="/systems.html#renewal">Policy Renewal</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="/client/login.html">Client Portal</a></li>
+                <li class="nav-item"><a class="nav-link" href="/employee/login.html">Employee Portal</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="container">
+        <h1>Welcome to InsuranceCo</h1>
+        <p>Your trusted partner for efficient, transparent, and reliable insurance services</p>
+        <a href="systems.html" class="btn btn-light btn-lg mt-3">Explore Our Systems</a>
+        <a href="about.html" class="btn btn-outline-light btn-lg mt-3 ms-2">About Us</a>
+    </div>
+</section>
+
+<!-- FEATURES / EA HIGHLIGHTS -->
+<section class="section-padding text-center">
+    <div class="container">
+        <h2 class="fw-bold">Our Enterprise Architecture</h2>
+        <p class="text-muted mt-3 mx-auto" style="max-width: 900px;">
+            InsuranceCo integrates three core systems to streamline client onboarding, claims processing, and policy renewal, 
+            ensuring seamless customer experiences and operational excellence.
+        </p>
+
+        <div class="row g-4 mt-5">
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="fw-bold text-primary">Client Onboarding</h5>
+                        <p>Accurate data collection, identity verification, and policy initialization.</p>
+                        <a href="systems.html#onboarding" class="btn btn-primary btn-sm">Learn More</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="fw-bold text-primary">Claims Processing</h5>
+                        <p>Fair and timely claim evaluation while preventing fraud.</p>
+                        <a href="systems.html#claims" class="btn btn-primary btn-sm">Learn More</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="fw-bold text-primary">Policy Renewal</h5>
+                        <p>Track policies, send renewal notifications, and ensure continuous coverage.</p>
+                        <a href="systems.html#renewal" class="btn btn-primary btn-sm">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CALL TO ACTION -->
+<section class="section-padding text-center bg-light">
+    <div class="container">
+        <h2 class="fw-bold">Ready to get started?</h2>
+        <p class="text-muted mt-3">Access your portal or learn more about our systems and services.</p>
+        <a href="client/login.html" class="btn btn-primary btn-lg mt-3">Client Login</a>
+        <a href="employee/login.html" class="btn btn-outline-primary btn-lg mt-3 ms-2">Employee Login</a>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-primary text-white text-center py-3">
+    <p class="mb-0">© 2025 InsuranceCo. All Rights Reserved</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
